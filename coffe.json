@@ -4,21 +4,21 @@
       "coffee_id": 1,
       "coffee_title": "Caffè Latte",
       "coffee_detail": "Rich, full-bodied espresso in steamed milk, lightly topped with foam. A caffè latte is simply a shot or two of bold, tasty espresso with fresh, sweet steamed milk over it.",
-      "coffee_thumbnails": https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_latte_thumbnail.png
-      "coffee_poster": https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_latte_poster.jpg
+      "coffee_thumbnails": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_latte_thumbnail.png",
+      "coffee_poster": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_latte_poster.jpg",
     },
     {
       "coffee_id": 2,
       "coffee_title": "Cappuccino",
       "coffee_detail": "Espresso with steamed milk, topped with a deep layer of foam.",
-      "coffee_thumbnails": "https://raw.githubusercontent.com/hauraqrrta/coffeeshop-api/main/images/cappuccino_thumbnail.png",
-      "coffee_poster": "https://raw.githubusercontent.com/hauraqrrta/coffeeshop-api/main/images/cappuccino_poster.jpg"
+      "coffee_thumbnails": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/images/cappuccino_thumbnail.png",
+      "coffee_poster": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/images/cappuccino_poster.jpg"
     },
     {
       "coffee_id": 3,
       "coffee_title": "Caffè Mocha",
       "coffee_detail": "Espresso with bittersweet mocha sauce and steamed milk, topped with sweetened whipped cream. Delightful.",
-      "coffee_thumbnails": https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_mocha_thumbnail.png 
+      "coffee_thumbnails": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_mocha_thumbnail.png", 
       "coffee_poster": "https://raw.githubusercontent.com/DewiYanti2303558/CoffeShop/main/caffe_mocha_poster.jpg",
     },
     {
